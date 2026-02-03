@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fun Math Quiz 🎈</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="card">
+      <h1>Fun Math Quiz 🎉</h1>
+      <p class="subtitle">Math Quiz — Questions</p>
+
+      <div class="controls">
+        <label>Level: <input id="level" type="number" min="1" value="1" style="width:5rem"></label>
+      </div>
+
+      <div id="levelObjectives" class="objectives">
+        <div class="obj-title">Level Objectives</div>
+        <div id="objContent" class="obj-content">Addition: 100%<br>Subtraction: 0%<br>Multiplication: 0%<br>Division: 0%</div>
+        <div id="objLine" class="obj-line">Focus: Addition and Subtraction at this level</div>
+      </div>
+
+      <div id="questionArea" class="question-area">
+        <div id="question" class="question" role="button" tabindex="0">Click here to start!</div>
+        <input id="answer" type="number" placeholder="Your answer" />
+        <div style="width:100%;display:flex;justify-content:center;margin-top:8px">
+          <button id="submitBtn" class="btn primary" style="width:50%;font-size:20px;padding:14px">Submit Answer</button>
+        </div>
+        <div class="btn-row" style="margin-top:10px;justify-content:center">
+          <button id="stopBtn" class="btn" disabled>Stop</button>
+        </div>
+      </div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <div class="status">Score: <span id="score">0</span> — Total questions so far: <span id="count">0</span></div>
+
+      <!-- Summary modal -->
+      <div id="summaryModal" class="modal hidden">
+        <div class="modal-card summary-card">
+          <h2>Quiz Summary</h2>
+          <div id="summaryContent" class="summary-content"></div>
+          <div style="margin-top:14px">
+            <button id="restartBtn" class="btn primary">Restart Quiz</button>
+            <button id="closeSummary" class="btn">Close</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Level-up modal -->
+      <div id="levelUpModal" class="modal hidden">
+        <div class="modal-card">
+          <h2>🎉 Level Up!</h2>
+          <p id="levelUpMsg"></p>
+          <div style="margin-top:12px">
+            <button id="continueLevelBtn" class="btn primary">Start Next Level</button>
+            <button id="endQuizBtn" class="btn">End Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">Great job! Take breaks and have fun 😊</div>
+    </main>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
